@@ -1,13 +1,13 @@
-include ../includes/navigation.pug
+canvas#stage.stage
 
-main.page-main
-  section.hero
-    h1 Home Page
-    p Welcome to the starter boilerplate.
-    ul
-      li Vite development server
-      li Sass styling support
-      li Pug template structure
-    #image-block
+header.top
+  a.top__brand(href="/") Patch Bay
+  p.top__note Unplug a cable and patch it somewhere else
 
-include ../includes/footer.pug
+footer.bar
+  p.bar__hint Drag a plug to a free jack. Drag a cable to swing it.
+  .bar__actions
+    button.button.button--fill(type="button" data-add) New cable
+    button.button(type="button" data-unplug) Unplug all
+    button.button(type="button" data-reset) Reset
+  p.bar__keys N new · U unplug · R reset · Space pause
